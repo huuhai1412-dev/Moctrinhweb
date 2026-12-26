@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ — Mộc Trinh</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="21f6611f7fd53e37===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#6E2517',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#8C3B2B',
+        'on-primary-container': '#FFDAD3',
+        'secondary': '#8E4D2A',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FEAA7F',
+        'on-secondary-container': '#542101',
+        'tertiary': '#004541',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#005F59',
+        'on-tertiary-container': '#A6F0E8',
+        'accent': '#C87D55',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFF8F6',
+        'on-background': '#221A18',
+        'surface': '#FFF8F6',
+        'surface-dim': '#E7D6D3',
+        'surface-bright': '#FFF8F6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF0EE',
+        'surface-container': '#FCEAE7',
+        'surface-container-high': '#F6E4E1',
+        'surface-container-highest': '#F0DFDB',
+        'on-surface': '#221A18',
+        'surface-variant': '#F8DCD7',
+        'on-surface-variant': '#55423F',
+        'outline': '#88726E',
+        'outline-variant': '#DBC1BC',
+        'inverse-surface': '#382E2C',
+        'inverse-on-surface': '#FFEDE9',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&amp;family=Be+Vietnam+Pro:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-8">
+      <a href="../trang-chu/TrangChu.html" class="flex items-center gap-2.5 text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">carpenter</span>
+        <span class="font-headline text-headline-md text-on-surface">Mộc Trinh</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-8">
+        <a href="../trang-chu/TrangChu.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change pb-1">Trang chủ</a>
+        <a href="../gioi-thieu/GioiThieu.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change pb-1">Giới thiệu</a>
+        <a href="../cua-hang/CuaHang.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change pb-1">Cửa hàng</a>
+        <a href="../blog/Blog.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change pb-1">Blog</a>
+        <a href="../lien-he/LienHe.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1">Liên hệ</a>
+      </nav>
+
+      <a href="../lien-he/LienHe.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+        <span data-design-text-token="label-lg">Đặt lịch tư vấn</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="max-w-7xl mx-auto px-page-margin py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left Column: Showroom & Contact Details -->
+        <div class="lg:col-span-5 flex flex-col gap-8">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Liên hệ &amp; Đặt lịch</span>
+            <h1 class="font-display text-display-md text-on-surface text-balance">Đặt lịch tư vấn &amp; báo giá căn hộ</h1>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Chuyên viên kỹ thuật của Mộc Trinh sẽ liên hệ xác nhận trong vòng 2 giờ làm việc để hẹn lịch đo đạc hoặc đón tiếp bạn tại showroom.
+            </p>
+          </div>
+
+          <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDc4Iy6e4ECMlBocPcjHFTDD0gqKWBzEzx9lBArDIg106jDL-5t2-IeG6g13UtQSZ9UFK275ZZ54e2rl-lg0_BvkD0S7W1UuBwc3Ys6C12EBXSqMVCt9DAsaaJeFI0I78meCZB1g2iYItjtWl2gfAP6KmEvU5PWdE71WacMpryBTjVmoOc-sYtI9QVu2I1rRu1980HmHhlaqAMyIOMmC-dB0aL366ahdByJs2oSfrFk7X4AN55u78Pv_Zs0" alt="Showroom Mộc Trinh tại Hà Nội" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="f1910322f74c317c===../../images/showroom_moc_vien.jpg">
+          </div>
+
+          <div class="rounded-md border border-outline-variant bg-surface-container-lowest p-6 flex flex-col gap-4">
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-title-lg text-primary mt-0.5" aria-hidden="true">location_on</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-on-surface">Showroom Mộc Trinh — Hà Nội</span>
+                <span class="font-body text-body-md text-on-surface-variant">Số 2, thôn Hà Lâm 1, xã Thư Lâm, TP. Hà Nội</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-title-lg text-primary mt-0.5" aria-hidden="true">call</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-on-surface">Hotline tư vấn &amp; Zalo</span>
+                <span class="font-body text-body-md text-on-surface-variant tabular-nums">0399702005</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-title-lg text-primary mt-0.5" aria-hidden="true">schedule</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-on-surface">Giờ mở cửa</span>
+                <span class="font-body text-body-md text-on-surface-variant">Thứ 2 – Chủ nhật: 09:00 – 20:00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zalo QR Contact Card -->
+          <div class="rounded-md border border-outline-variant bg-surface-container-lowest p-6 flex flex-col sm:flex-row items-center gap-6">
+            <div class="w-40 shrink-0 rounded overflow-hidden border border-outline-variant bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbjQ-bSB-cLRNohz489CSRRzguIhff0QMBN1CiotLCF_6XdWTL9VTt3F3hSbkW1X33nxW1ubV3MRal8p-sK1ETC-MBbLteyNTYzMnSLqvPQL0xMF3c5x-oz_TZ0KItHZFBMP_UzPZnJo6Ayy5AmJl05IWcxBkuSNxQIXCC__7JlnsnQZin5ELXJEYAUga7HRtlQce9m3XG-3-ze4WKltzeS9lbmezRoIrhd7_bGr-eGfuucaYAtdvRgQc" alt="Danh thiếp Zalo Hữu Hải — Mộc Trinh" class="w-full h-auto object-contain" data-stitch-original-src="689d34ebf74e1e48===../../uploads/1798291484066_206210575125459621_1090306-8ce732.jpg">
+            </div>
+            <div class="flex flex-col gap-2 text-center sm:text-left">
+              <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Kết nối Zalo trực tiếp</span>
+              <h2 class="font-headline text-headline-sm text-on-surface">Quét mã QR Danh thiếp Zalo</h2>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Mở ứng dụng Zalo và quét mã bên cạnh để gửi mặt bằng căn hộ và trao đổi trực tiếp với anh Hữu Hải (<span class="tabular-nums">0399702005</span>).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Consultation & Quote Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-md border border-outline-variant bg-surface-container-lowest p-8 md:p-10">
+            <h2 class="font-headline text-headline-md text-on-surface mb-2">Thông tin yêu cầu tư vấn</h2>
+            <p class="font-body text-body-md text-on-surface-variant mb-8">
+              Điền thông tin căn hộ và dòng sản phẩm quan tâm để nhận báo giá sơ bộ kèm lịch hẹn khảo sát.
+            </p>
+
+            <form id="consultation-form" class="flex flex-col gap-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Họ và tên</span>
+                  <input type="text" required placeholder="Nguyễn Minh Tuấn" class="w-full px-4 py-3 rounded border border-outline-variant bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-2">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Số điện thoại / Zalo</span>
+                  <div class="relative flex items-center">
+                    <span class="absolute left-3.5 text-on-surface-variant pointer-events-none" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">call</span>
+                    </span>
+                    <input type="tel" required placeholder="0399702005" inputmode="numeric" class="w-full pl-11 pr-4 py-3 rounded border border-outline-variant bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                </label>
+              </div>
+
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tên chung cư &amp; diện tích phòng ngủ (nếu có)</span>
+                <input type="text" placeholder="Ví dụ: Vinhomes Ocean Park, phòng ngủ chính 14m²" class="w-full px-4 py-3 rounded border border-outline-variant bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+
+              <fieldset class="flex flex-col gap-3">
+                <legend class="font-label text-label-md text-on-surface">Sản phẩm bạn đang quan tâm</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <label class="flex items-center gap-2.5 p-3 rounded border border-outline-variant bg-surface-container-low cursor-pointer">
+                    <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                    <span class="font-body text-body-md text-on-surface">Giường ngủ gỗ</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded border border-outline-variant bg-surface-container-low cursor-pointer">
+                    <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                    <span class="font-body text-body-md text-on-surface">Tủ quần áo may đo</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded border border-outline-variant bg-surface-container-low cursor-pointer">
+                    <input type="checkbox" class="rounded border-outline-variant text-primary focus:ring-primary">
+                    <span class="font-body text-body-md text-on-surface">Tab &amp; bàn trang điểm</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="flex flex-col gap-3">
+                <legend class="font-label text-label-md text-on-surface">Hình thức tư vấn mong muốn</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <label class="flex items-center gap-2.5 p-3 rounded border border-outline-variant bg-surface-container-lowest cursor-pointer">
+                    <input type="radio" name="visitType" value="home" checked class="border-outline-variant text-primary focus:ring-primary">
+                    <span class="font-body text-body-md text-on-surface">Khảo sát đo đạc tận căn hộ</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded border border-outline-variant bg-surface-container-lowest cursor-pointer">
+                    <input type="radio" name="visitType" value="showroom" class="border-outline-variant text-primary focus:ring-primary">
+                    <span class="font-body text-body-md text-on-surface">Gặp trực tiếp tại Showroom Hà Lâm 1</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface">Ghi chú kích thước hoặc yêu cầu thêm</span>
+                <textarea rows="3" placeholder="Ví dụ: Cần giường 1m6 x 2m có hộc kéo và tủ kịch trần cao 2m6..." class="w-full px-4 py-3 rounded border border-outline-variant bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+              </label>
+
+              <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Gửi yêu cầu đặt lịch tư vấn</span>
+                </button>
+                <span class="font-body text-body-md text-on-surface-variant">Khảo sát &amp; báo giá hoàn toàn miễn phí.</span>
+              </div>
+
+              <div id="form-success" hidden class="p-4 rounded border border-tertiary bg-tertiary-container text-on-tertiary-container font-body text-body-md">
+                Đã tiếp nhận yêu cầu! Chuyên viên Mộc Trinh sẽ gọi xác nhận lịch hẹn với bạn trong 2 giờ làm việc.
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-container-low border-t border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-outline-variant">
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">carpenter</span>
+            <span class="font-headline text-headline-md text-on-surface">Mộc Trinh</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md">
+            Xưởng nội thất gỗ tự nhiên may đo cho căn hộ — chuyên giường ngủ và tủ quần áo bền vững theo thời gian.
+          </p>
+          <p class="font-body text-body-md text-on-surface">
+            Showroom: Số 2, thôn Hà Lâm 1, xã Thư Lâm, TP. Hà Nội · Hotline: <span class="tabular-nums">0399702005</span>
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-on-surface">Điều hướng</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface-variant">
+            <li><a href="../trang-chu/TrangChu.html" class="hover:text-primary">Trang chủ</a></li>
+            <li><a href="../gioi-thieu/GioiThieu.html" class="hover:text-primary">Giới thiệu</a></li>
+            <li><a href="../cua-hang/CuaHang.html" class="hover:text-primary">Cửa hàng</a></li>
+            <li><a href="../blog/Blog.html" class="hover:text-primary">Blog</a></li>
+            <li><a href="../lien-he/LienHe.html" class="hover:text-primary">Liên hệ</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-on-surface">Dịch vụ căn hộ</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface-variant">
+            <li>Đo đạc tận nơi miễn phí</li>
+            <li>Phác thảo 3D theo mặt bằng</li>
+            <li>Giao lắp hoàn thiện 14 ngày</li>
+            <li>Bảo hành kết cấu gỗ 5 năm</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-md text-on-surface-variant">
+        <span>© 2026 Mộc Trinh. Nội thất gỗ tự nhiên cho căn hộ.</span>
+        <span>Mở cửa: Thứ 2 – Chủ nhật (09:00 – 20:00)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('consultation-form');
+      var success = document.getElementById('form-success');
+      if (form && success) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          success.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Mộc Trinh",
+  "description": "Xưởng nội thất gỗ tự nhiên may đo cho căn hộ — chuyên giường ngủ, tủ quần áo kịch trần, tab và bàn trang điểm bền vững theo thời gian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
